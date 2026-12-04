@@ -19,6 +19,7 @@ Je suis **AI/ML Engineer chez GO AI CORP** depuis juillet 2026 et élève ingén
 Je construis des systèmes d'IA qui transforment des données brutes et des documents en décisions : collecte de données à grande échelle, OCR, extraction d'informations par LLM, RAG, et modèles de Machine Learning, de la préparation des données jusqu'à l'évaluation.
 
 - 🏆 **1er prix**, Compétition Data IA, GO AI ACADEMY (2025)
+- 🥉 **3e prix**, Hackathon Technologie & IA, L'Aube de l'IA (édition 2, HESTIM Casablanca, 2026) avec **Vérif'Afrique**
 - 📜 Machine Learning Specialization (Stanford / Coursera), Mathematics for ML & Data Science (DeepLearning.AI)
 
 ## Expérience
@@ -39,6 +40,8 @@ Je construis des systèmes d'IA qui transforment des données brutes et des docu
 
 | Projet | Description | Stack |
 |---|---|---|
+| 🛡️ [**Vérif'Afrique**](https://t.me/Verif_Afrique_Sec_bot) | Assistant anti-arnaque (Maroc, Bénin, Burkina Faso) qui vérifie si un SMS, un message WhatsApp ou une capture d'écran vient vraiment de l'institution qu'il cite : registre de 79 institutions officielles, analyse des liens, OCR, verdict et score. 🥉 3ᵉ prix L'Aube de l'IA 2026. Mon rôle : registre, corpus et évaluation. 👉 [Tester le bot Telegram](https://t.me/Verif_Afrique_Sec_bot) | `Python` `LLM` `Tesseract` `Whisper` `Telegram Bot API` `Docker` |
+| 👻 [**Phantom Imports**](https://github.com/Hackaton-hub/kiro) | Garde-fou pour agents IA de code (Kiroween 2026) : avant chaque installation npm ou PyPI, un verdict ALLOW / REVIEW / BLOCK contre les paquets inventés par les LLM (*slopsquatting*). Mon rôle : analyse statique des paquets (Eye), page web, déploiement. 👉 [Démo](https://kiro-web-xi.vercel.app) | `TypeScript` `Kiro` `MCP` `Vercel` |
 | 🏥 [**SEHHA**](https://github.com/Ange735/sehha) | Moteur IA de triage médical (Youth Nexus Cyber AI Challenge) : agent conversationnel qui mène l'entretien clinique, triage CCMU 1 à 5 appuyé sur un RAG de protocoles médicaux, bascule LLM cloud / local. | `FastAPI` `LLM` `ChromaDB` `Groq` `Ollama` |
 | 💸 [**Fraude Mobile Money**](https://github.com/Ange735/mobile-money-fraude-kmeans) | Détection non supervisée de fraudes rares (< 2 %) sur 8 130 transactions : feature engineering, K-means, score d'anomalie et règles d'alerte explicables. | `scikit-learn` `Pandas` |
 | 🦯 [**Smart Blind Assistant**](https://github.com/Ange735/Smart_Blind_Assistant) | Application mobile d'assistance pour personnes malvoyantes : détection d'objets et d'obstacles, description vocale, commandes vocales. | `Flutter` `FastAPI` `YOLO` `STT/TTS` |
